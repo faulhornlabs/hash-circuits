@@ -1,7 +1,7 @@
 pragma circom 2.0.0;
 
 //
-// The Poseidon2 permutation for bn128 and t=3 
+// The Poseidon2 permutation for BN254 (alt-bn128) and t=3 
 //
 
 //------------------------------------------------------------------------------

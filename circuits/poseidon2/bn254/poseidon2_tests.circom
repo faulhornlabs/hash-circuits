@@ -8,7 +8,7 @@ include "poseidon2_merkle.circom";
 
 //------------------------------------------------------------------------------
 
-template Test_Poseidon2_permutation(dummy) {
+template Test_BN254_Poseidon2_permutation(dummy) {
 
   signal input  inp[3];
   signal output out;
@@ -24,7 +24,7 @@ template Test_Poseidon2_permutation(dummy) {
 
 //------------------------------------------------------------------------------
 
-template Test_Poseidon2_compression(dummy) {
+template Test_BN254_Poseidon2_compression(dummy) {
 
   signal input  inp[2];
   signal output out;
@@ -48,7 +48,7 @@ function CeilLog2(n) {
 
 //------------------------------------------------------------------------------
 
-template Test_Poseidon2_merkle_tree(n) {
+template Test_BN254_Poseidon2_merkle_tree(n) {
   
   var log2n = CeilLog2(n);
 

@@ -15,7 +15,7 @@ import Ref.Poseidon2.Zikkurat.Sponge
 
 poseidon2_sponge_rate1_test :: ArithHashTest
 poseidon2_sponge_rate1_test = MkGenericHashTest
-  { __circomFile     = "circuits/poseidon2/poseidon2_sponge.circom"
+  { __circomFile     = "circuits/poseidon2/bn254/poseidon2_sponge.circom"
   , __templateName   = "Poseidon2_sponge_hash_rate_1"
   , __inputSignal    = "inp"
   , __outputSignal   = "out"
@@ -24,7 +24,7 @@ poseidon2_sponge_rate1_test = MkGenericHashTest
 
 poseidon2_sponge_rate2_test :: ArithHashTest
 poseidon2_sponge_rate2_test = MkGenericHashTest
-  { __circomFile     = "circuits/poseidon2/poseidon2_sponge.circom"
+  { __circomFile     = "circuits/poseidon2/bn254/poseidon2_sponge.circom"
   , __templateName   = "Poseidon2_sponge_hash_rate_2"
   , __inputSignal    = "inp"
   , __outputSignal   = "out"
@@ -33,8 +33,8 @@ poseidon2_sponge_rate2_test = MkGenericHashTest
 
 poseidon2_merkle_tree_test :: ArithHashTest
 poseidon2_merkle_tree_test = MkGenericHashTest
-  { __circomFile     = "circuits/poseidon2/poseidon2_tests.circom"
-  , __templateName   = "Test_Poseidon2_merkle_tree"
+  { __circomFile     = "circuits/poseidon2/bn254/poseidon2_tests.circom"
+  , __templateName   = "Test_BN254_Poseidon2_merkle_tree"
   , __inputSignal    = "inp"
   , __outputSignal   = "out"
   , __testCases      = poseidon2_merkle_tree_vectors
@@ -71,8 +71,8 @@ poseidon2_merkle_tree_vectors =
 
 poseidon2_perm_test :: ArithHashTest
 poseidon2_perm_test = MkGenericHashTest
-  { __circomFile     = "circuits/poseidon2/poseidon2_tests.circom"
-  , __templateName   = "Test_Poseidon2_permutation"
+  { __circomFile     = "circuits/poseidon2/bn254/poseidon2_tests.circom"
+  , __templateName   = "Test_BN254_Poseidon2_permutation"
   , __inputSignal    = "inp"
   , __outputSignal   = "out"
   , __testCases      = poseidon2_perm_vectors
@@ -94,8 +94,8 @@ poseidon2_perm_vectors =
 
 poseidon2_compression_test :: ArithHashTest
 poseidon2_compression_test = MkGenericHashTest
-  { __circomFile     = "circuits/poseidon2/poseidon2_tests.circom"
-  , __templateName   = "Test_Poseidon2_compression"
+  { __circomFile     = "circuits/poseidon2/bn254/poseidon2_tests.circom"
+  , __templateName   = "Test_BN254_Poseidon2_compression"
   , __inputSignal    = "inp"
   , __outputSignal   = "out"
   , __testCases      = poseidon2_compression_vectors

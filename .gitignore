@@ -8,3 +8,4 @@ tmp
 *.sym
 *.r1cs
 *.wtns
+.ghc.environment*
